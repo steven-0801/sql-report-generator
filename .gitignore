@@ -1,0 +1,36 @@
+# Database files (too large)
+*.db
+*.sqlite
+*.sqlite3
+
+# Output files
+output/
+*.html
+*.png
+*.jpg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Sample output (keep folder but not files)
+sample_output/*.html
+sample_output/*.png
+!sample_output/.gitkeep
